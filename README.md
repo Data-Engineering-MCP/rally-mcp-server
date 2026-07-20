@@ -1,4 +1,4 @@
-# Rally MCP Server
+# Rally MCP Server 
 
 A [Model Context Protocol](https://modelcontextprotocol.io/) server that lets AI assistants interact with Rally (CA Agile Central).
 
